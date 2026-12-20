@@ -1,0 +1,23 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# Compiled executable & release archives
+*.exe
+*.zip
+
+# IDE & editor settings
+.idea/
+.vscode/
+
+# Runtime & user-specific data
+chrome_profile/
+tai_van_ban_settings.json
+lich_su_tai.json
+kiem_tra_trang.txt
